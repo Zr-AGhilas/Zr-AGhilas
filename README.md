@@ -1,51 +1,11 @@
-<p align="center">
-  <a href="https://github.com/Zr-AGhilas/Zr-AGhilas">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=1000&pause=800&color=0077FF&center=true&width=435&lines=Aghilas+Zerrouki" alt="Aghilas Zerrouki" />
-  </a>
-</p>
+<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=1000&pause=800&color=0077FF&center=true&width=435&lines=Aghilas+Zerrouki" alt="Aghilas Zerrouki" /> </p> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=0077FF&center=true&width=500&lines=M2+Student+in+Computer+Vision+%26+AI;Deep+Learning+%C2%B7+Representation+Learning;Aiming+for+a+PhD+in+Computer+Vision" alt="Typing intro" /> </p> <p align="center"> <a href="https://www.linkedin.com/in/aghilas-zerrouki-a51713256/"><img width="32px" alt="LinkedIn" title="LinkedIn" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"/></a> &#8287;&#8287;&#8287;&#8287;&#8287; <a href="https://web.telegram.org/a/#5404034777"><img width="32px" alt="Telegram" title="Telegram" src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"/></a> &#8287;&#8287;&#8287;&#8287;&#8287; <a href="mailto:aghilas.zerrouki.2004@gmail.com"><img width="32px" alt="Email" title="Email" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg"/></a> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=Zr-AGhilas&label=Profile%20views&color=0077FF&style=flat" alt="Profile views" /> </p>
+👋 About me
 
-<p align="center">
-  <a href="https://github.com/Zr-AGhilas/Zr-AGhilas">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1000&pause=1000&color=0077FF&center=true&width=435&lines=AI+Researcher;Master's+Student+at+Paris-Saclay;" />
-  </a>
-</p>
+👨‍💻 M2 Student in Computer Vision & AI @ Université Paris-Saclay
+📍 Paris, France
+🔍 Deep Learning · Representation Learning · Machine Vision
 
-<!-- Social icons -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/aghilas-zerrouki-a51713256/"><img width="32px" alt="LinkedIn" title="LinkedIn" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://web.telegram.org/a/#5404034777"><img width="32px" alt="Telegram" title="Telegram" src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://github.com/Zr-AGhilas/Zr-AGhilas"><img width="32px" alt="GitHub" title="GitHub" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg"/></a>
-</p>
+🔭 Currently working on task-guided compression of medical language models
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zerroukiaghilas&label=Profile%20views&color=0077FF&style=flat" alt="zerroukiaghilas" /> </p>
-
-- 🌱 I’m currently focusing on **Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision**  
-- 👯 I’m looking to collaborate on **AI and Machine Learning projects**  
-- 💬 Ask me about **Python, OpenCV, Machine Learning, Deep Learning, and AI research**  
-- 📫 How to reach me: **aghilas.zerrouki.2004@gmail.com** or [**Telegram**](https://web.telegram.org/a/#5404034777)  
-- ⚡ Fun fact: I enjoy building AI systems and solving complex problems using data!  
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/zerroukiaghilas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
-  <a href="https://web.telegram.org/a/#5404034777" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="telegram" height="30" width="40" /></a>
-  <a href="https://github.com/Zr-AGhilas/Zr-AGhilas" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" alt="github" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/></a>
-  <a href="https://ultralytics.com/" target="_blank" rel="noreferrer"><img src="https://cdn.prod.website-files.com/646dd1f1a3703e451ba81ecc/6499468f33db295c5a1219ec_Ultralytics_mark_blue.svg" alt="ultralytics" width="40" height="40"/></a>
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/numpy/numpy-icon.svg" alt="numpy" width="40" height="40"/></a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/></a>
-  <a href="https://matplotlib.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/></a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
-  <a href="https://www.cplusplus.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="c++" width="40" height="40"/></a>
-</p>
-
----
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Zr-Aghilas&show_icons=true&theme=dark&locale=en&layout=compact" alt="Zr-Aghilas" /></p>
+🛠️ Languages & Tools
+<p align="left"> <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="pytorch" width="40" height="40"/></a> <a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" width="40" height="40"/></a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="40" height="40"/></a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/></a> <a href="https://ultralytics.com/" target="_blank" rel="noreferrer"><img src="https://cdn.prod.website-files.com/646dd1f1a3703e451ba81ecc/6499468f33db295c5a1219ec_Ultralytics_mark_blue.svg" alt="ultralytics" width="40" height="40"/></a> <a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/numpy/numpy-icon.svg" alt="numpy" width="40" height="40"/></a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/></a> <a href="https://matplotlib.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/></a> <a href="https://docs.ros.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ros/ros-original.svg" alt="ros2" width="40" height="40"/></a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/></a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/></a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a> <a href="https://isocpp.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="c++" width="40" height="40"/></a> </p>
